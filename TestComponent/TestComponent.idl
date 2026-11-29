@@ -393,6 +393,28 @@ namespace TestComponent
         Int32 ReadOverridableValue();
     }
 
+    // Composable classes that implement a collection or IClosable, as XAML's
+    // ResourceDictionary, DependencyObjectCollection and
+    // DesktopWindowXamlSource do, for testing that a projection gives a
+    // derived class the protocols of the class it derives from.
+    unsealed runtimeclass ComposableVector : Windows.Foundation.Collections.IVector<Int32>
+    {
+        ComposableVector();
+    }
+
+    unsealed runtimeclass ComposableMap : Windows.Foundation.Collections.IMap<String, Int32>
+    {
+        ComposableMap();
+    }
+
+    unsealed runtimeclass ComposableClosable : Windows.Foundation.IClosable
+    {
+        ComposableClosable();
+
+        // Whether Close() has been called.
+        Boolean IsClosed{ get; };
+    }
+
     // An async action whose every step the caller drives, for testing how a
     // projection waits for an operation, cancels it and lets go of it.
     //

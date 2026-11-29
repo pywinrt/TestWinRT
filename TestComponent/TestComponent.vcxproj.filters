@@ -24,6 +24,9 @@
     <ClCompile Include="AsyncOperationSource.cpp" />
     <ClCompile Include="CountedFactory.cpp" />
     <ClCompile Include="FactoryCounter.cpp" />
+    <ClCompile Include="ComposableClosable.cpp" />
+    <ClCompile Include="ComposableMap.cpp" />
+    <ClCompile Include="ComposableVector.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />
@@ -40,6 +43,9 @@
     <ClInclude Include="ControlledAsync.h" />
     <ClInclude Include="CountedFactory.h" />
     <ClInclude Include="FactoryCounter.h" />
+    <ClInclude Include="ComposableClosable.h" />
+    <ClInclude Include="ComposableMap.h" />
+    <ClInclude Include="ComposableVector.h" />
   </ItemGroup>
   <ItemGroup>
     <Midl Include="TestComponent.idl" />

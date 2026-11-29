@@ -152,6 +152,9 @@
     <ClInclude Include="ControlledAsync.h" />
     <ClInclude Include="Class.h" />
     <ClInclude Include="Composable.h" />
+    <ClInclude Include="ComposableClosable.h" />
+    <ClInclude Include="ComposableMap.h" />
+    <ClInclude Include="ComposableVector.h" />
     <ClInclude Include="CountedFactory.h" />
     <ClInclude Include="Derived.h" />
     <ClInclude Include="DerivedOverride.h" />
@@ -167,6 +170,9 @@
     <ClCompile Include="AsyncOperationSource.cpp" />
     <ClCompile Include="Class.cpp" />
     <ClCompile Include="Composable.cpp" />
+    <ClCompile Include="ComposableClosable.cpp" />
+    <ClCompile Include="ComposableMap.cpp" />
+    <ClCompile Include="ComposableVector.cpp" />
     <ClCompile Include="CountedFactory.cpp" />
     <ClCompile Include="Derived.cpp" />
     <ClCompile Include="DerivedOverride.cpp" />
